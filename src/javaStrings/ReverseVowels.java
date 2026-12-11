@@ -1,5 +1,5 @@
-package JavaStrings;
-//Revision On 15 th Nov- it should b e done 
+package javaStrings;
+//Revision On  th Nov- it should b e done 
 public class ReverseVowels {
 
 	public static void main(String[] args) {

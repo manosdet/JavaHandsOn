@@ -1,4 +1,4 @@
-package JavaOOPs;
+package javaOOPs;
 
 public class Polymorphism {
 	

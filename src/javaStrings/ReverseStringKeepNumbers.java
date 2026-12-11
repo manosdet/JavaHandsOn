@@ -1,4 +1,4 @@
-package JavaStrings;
+package javaStrings;
 
 public class ReverseStringKeepNumbers {
 
